@@ -72,7 +72,7 @@ function renderProjects(projects) {
           src="${p.image}"
           alt="${p.title}"
           loading="lazy"
-          onerror="this.src='assets/images/placeholder.jpg'"
+          onerror="this.src='assets/images/placeholder.svg'"
         />
       </div>
       <div class="project-body">

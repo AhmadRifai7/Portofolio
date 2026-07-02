@@ -18,7 +18,7 @@ const PORTFOLIO = {
   /* ---- Social Links ---- */
   socials: {
     linkedin: 'https://linkedin.com/in/ahmadrif',   // ganti
-    github:   'https://github.com/amdrxyz',          // ganti
+    github:   'https://github.com/AhmadRifai7',      // ganti
   },
 
   /* ---- Hero Headline (2 kata untuk styling) ---- */
@@ -32,21 +32,21 @@ const PORTFOLIO = {
       tag:   'Budget Management',
       title: 'FOLU NC-1 Financial System',
       desc:  'Built a structured budget tracking system for Norway-funded forestry program under Kemenhut/BPDLH, covering multi-donor compliance and VAT exemption workflows.',
-      image: 'assets/images/project-1.jpg',   // ganti path gambar lo
+      image: 'assets/images/project-1.svg',   // ganti path gambar lo
       link:  '#',
     },
     {
       tag:   'Procurement',
       title: 'POKJA/LPSE Procurement Flow',
       desc:  'Designed and executed end-to-end procurement operations for PMU FOLU, ensuring compliance with GoI and Norway donor requirements across multiple contract cycles.',
-      image: 'assets/images/project-2.jpg',
+      image: 'assets/images/project-2.svg',
       link:  '#',
     },
     {
       tag:   'Dashboard',
       title: 'AI Office Assistant',
       desc:  'Built an AI-powered work dashboard (amdrxyz-work.netlify.app) using vanilla JS, integrated with Claude API for document drafting and admin automation.',
-      image: 'assets/images/project-3.jpg',
+      image: 'assets/images/project-3.svg',
       link:  'https://amdrxyz-work.netlify.app',
     },
   ],

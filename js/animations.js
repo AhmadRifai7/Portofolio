@@ -6,7 +6,7 @@
 
 function initAnimations() {
   if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') {
-    console.warn('GSAP or ScrollTrigger not loaded yet.');
+    console.warn('GSAP or ScrollTrigger not loaded — animations skipped.');
     return;
   }
 
@@ -42,8 +42,11 @@ function initAnimations() {
       duration: 0.5,
     }, '-=0.2');
 
-  /* ============ PROJECTS ============ */
-  gsap.from('.projects-header', {
+  /* ============ SCROLL SECTIONS ============ */
+  // immediateRender: false keeps content visible until scroll trigger fires
+  const scrollFrom = (targets, vars) => gsap.from(targets, { ...vars, immediateRender: false });
+
+  scrollFrom('.projects-header', {
     scrollTrigger: {
       trigger: '#projects',
       start: 'top 85%',
@@ -54,7 +57,7 @@ function initAnimations() {
     ease: 'power3.out',
   });
 
-  gsap.from('.project-card', {
+  scrollFrom('.project-card', {
     scrollTrigger: {
       trigger: '.projects-grid',
       start: 'top 80%',
@@ -66,8 +69,7 @@ function initAnimations() {
     ease: 'power3.out',
   });
 
-  /* ============ SKILLS ============ */
-  gsap.from('.skills-header', {
+  scrollFrom('.skills-header', {
     scrollTrigger: {
       trigger: '#skills',
       start: 'top 85%',
@@ -78,7 +80,7 @@ function initAnimations() {
     ease: 'power3.out',
   });
 
-  gsap.from('.skill-item', {
+  scrollFrom('.skill-item', {
     scrollTrigger: {
       trigger: '.skills-grid',
       start: 'top 85%',
@@ -90,8 +92,7 @@ function initAnimations() {
     ease: 'back.out(1.7)',
   });
 
-  /* ============ CONTACT ============ */
-  gsap.from('.contact-card', {
+  scrollFrom('.contact-card', {
     scrollTrigger: {
       trigger: '#contact',
       start: 'top 80%',
@@ -102,7 +103,7 @@ function initAnimations() {
     ease: 'power3.out',
   });
 
-  gsap.from('.contact-title, .contact-sub, .contact-actions', {
+  scrollFrom('.contact-title, .contact-sub, .contact-actions', {
     scrollTrigger: {
       trigger: '.contact-card',
       start: 'top 70%',

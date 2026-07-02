@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Budget Management">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4a5568"/>
+      <stop offset="100%" stop-color="#595f65"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg1)"/>
+  <rect x="120" y="120" width="560" height="280" rx="20" fill="#e0e5ec" opacity="0.95"/>
+  <rect x="160" y="160" width="200" height="24" rx="6" fill="#595f65" opacity="0.25"/>
+  <rect x="160" y="210" width="480" height="12" rx="4" fill="#595f65" opacity="0.15"/>
+  <rect x="160" y="240" width="420" height="12" rx="4" fill="#595f65" opacity="0.15"/>
+  <rect x="160" y="270" width="360" height="12" rx="4" fill="#595f65" opacity="0.15"/>
+  <rect x="160" y="320" width="140" height="48" rx="10" fill="#595f65" opacity="0.35"/>
+  <text x="400" y="455" text-anchor="middle" font-family="Syne, sans-serif" font-size="28" font-weight="700" fill="#e0e5ec">Budget Management</text>
+</svg>

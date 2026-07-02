@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Procurement">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3d4450"/>
+      <stop offset="100%" stop-color="#595f65"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg2)"/>
+  <rect x="140" y="100" width="520" height="300" rx="20" fill="#e0e5ec" opacity="0.95"/>
+  <rect x="180" y="140" width="80" height="80" rx="12" fill="#595f65" opacity="0.2"/>
+  <rect x="280" y="150" width="320" height="16" rx="4" fill="#595f65" opacity="0.25"/>
+  <rect x="280" y="180" width="260" height="12" rx="4" fill="#595f65" opacity="0.15"/>
+  <rect x="180" y="250" width="440" height="2" fill="#595f65" opacity="0.12"/>
+  <rect x="180" y="280" width="360" height="12" rx="4" fill="#595f65" opacity="0.15"/>
+  <rect x="180" y="310" width="400" height="12" rx="4" fill="#595f65" opacity="0.15"/>
+  <rect x="180" y="340" width="120" height="36" rx="8" fill="#595f65" opacity="0.35"/>
+  <text x="400" y="455" text-anchor="middle" font-family="Syne, sans-serif" font-size="28" font-weight="700" fill="#e0e5ec">Procurement</text>
+</svg>
