@@ -1,0 +1,347 @@
+/* ============================================
+   PORTFOLIO — sections.css
+   Hero, Projects, Skills, Contact, Footer
+   ============================================ */
+
+/* ===================== HERO ===================== */
+
+#hero {
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 7rem;
+  padding-inline: 1.5rem;
+  text-align: center;
+}
+
+.hero-inner {
+  max-width: 56rem;
+}
+
+.hero-headline {
+  font-size: clamp(3rem, 10vw, 7rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  margin-bottom: 1.5rem;
+}
+
+.hero-headline span {
+  display: inline-block;
+  position: relative;
+}
+
+/* Subtle underline accent on second word */
+.hero-headline .accent-word {
+  color: var(--clr-primary);
+}
+
+.hero-sub {
+  font-size: clamp(1rem, 2.5vw, 1.35rem);
+  opacity: 0.75;
+  max-width: 38rem;
+  margin-inline: auto;
+  margin-bottom: 3rem;
+  line-height: 1.6;
+}
+
+.hero-ctas {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.hero-cta-primary {
+  padding: 1rem 2.5rem;
+  font-size: 1.1rem;
+  border-radius: var(--radius-sm);
+}
+
+.hero-cta-secondary {
+  padding: 1rem 2.5rem;
+  font-size: 1.1rem;
+  border-radius: var(--radius-sm);
+  border: 2px solid rgba(89, 95, 101, 0.2);
+  background: transparent;
+  box-shadow: none;
+  font-family: var(--font-display);
+  font-weight: 700;
+  transition: border-color var(--transition), color var(--transition);
+}
+
+.hero-cta-secondary:hover {
+  border-color: var(--clr-primary);
+  color: var(--clr-primary);
+  transform: scale(0.98);
+}
+
+@media (min-width: 640px) {
+  .hero-ctas { flex-direction: row; justify-content: center; }
+  .hero-cta-primary, .hero-cta-secondary { width: auto; }
+}
+
+/* Scroll indicator */
+.scroll-hint {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  opacity: 0.45;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  animation: bob 2s ease-in-out infinite;
+}
+
+.scroll-hint .material-symbols-outlined {
+  font-size: 1.25rem;
+}
+
+@keyframes bob {
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50%       { transform: translateX(-50%) translateY(6px); }
+}
+
+/* ===================== PROJECTS ===================== */
+
+#projects {
+  padding-block: var(--section-py);
+  padding-inline: 1.5rem;
+}
+
+.projects-header {
+  margin-bottom: 4rem;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+}
+
+@media (min-width: 768px) {
+  .projects-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (min-width: 1024px) {
+  .projects-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* Project card */
+.project-card {
+  overflow: hidden;
+}
+
+.project-thumb {
+  height: 14rem;
+  overflow: hidden;
+  border-radius: var(--radius-md) var(--radius-md) 0 0;
+  background: rgba(89, 95, 101, 0.1);
+}
+
+.project-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s var(--ease-out);
+}
+
+.project-card:hover .project-thumb img {
+  transform: scale(1.08);
+}
+
+.project-body {
+  padding: 1.75rem 2rem;
+}
+
+.project-tag {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--clr-primary);
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.project-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.project-desc {
+  opacity: 0.65;
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.65;
+}
+
+.project-link {
+  padding: 0.5rem 1.5rem;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  gap: 0.4rem;
+}
+
+.project-link .material-symbols-outlined {
+  font-size: 1rem;
+  line-height: 1;
+  transition: transform var(--transition);
+}
+
+.project-card:hover .project-link .material-symbols-outlined {
+  transform: translateX(4px);
+}
+
+/* ===================== SKILLS ===================== */
+
+#skills {
+  padding-block: var(--section-py);
+  padding-inline: 1.5rem;
+}
+
+.skills-header {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 4rem;
+}
+
+.skills-header p {
+  max-width: 28rem;
+  opacity: 0.65;
+}
+
+@media (min-width: 768px) {
+  .skills-header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+
+@media (min-width: 480px) {
+  .skills-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (min-width: 768px) {
+  .skills-grid { grid-template-columns: repeat(4, 1fr); }
+}
+
+@media (min-width: 1024px) {
+  .skills-grid { grid-template-columns: repeat(6, 1fr); }
+}
+
+/* ===================== CONTACT / FOOTER ===================== */
+
+#contact {
+  padding-block: var(--section-py);
+  padding-inline: 1.5rem;
+  border-top: 1px solid rgba(0,0,0,0.05);
+}
+
+.contact-card {
+  padding: clamp(2.5rem, 8vw, 5rem);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Decorative blobs behind the contact card */
+.contact-card::before,
+.contact-card::after {
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.06;
+  pointer-events: none;
+  background: var(--clr-primary);
+}
+
+.contact-card::before {
+  width: 28rem;
+  height: 28rem;
+  top: -8rem;
+  right: -6rem;
+}
+
+.contact-card::after {
+  width: 20rem;
+  height: 20rem;
+  bottom: -6rem;
+  left: -4rem;
+}
+
+.contact-inner {
+  position: relative;
+  z-index: 1;
+}
+
+.contact-title {
+  font-size: clamp(2rem, 6vw, 4rem);
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+}
+
+.contact-sub {
+  font-size: 1.1rem;
+  opacity: 0.65;
+  max-width: 30rem;
+  margin-inline: auto;
+  margin-bottom: 3rem;
+}
+
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.25rem;
+}
+
+.contact-email-btn {
+  padding: 1.1rem 2.5rem;
+  font-size: 1.05rem;
+  border-radius: var(--radius-sm);
+  gap: 0.6rem;
+}
+
+.contact-email-btn .material-symbols-outlined {
+  font-size: 1.25rem;
+}
+
+.social-links {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.social-btn {
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: var(--radius-sm);
+}
+
+.social-btn svg {
+  width: 1.35rem;
+  height: 1.35rem;
+}
+
+/* Footer bottom */
+.footer-bottom {
+  text-align: center;
+  margin-top: 3rem;
+  font-size: 0.85rem;
+  opacity: 0.45;
+}

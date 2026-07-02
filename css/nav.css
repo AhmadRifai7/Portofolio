@@ -1,0 +1,132 @@
+/* ============================================
+   PORTFOLIO — nav.css
+   Navigation: desktop + mobile
+   ============================================ */
+
+#navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+  padding: 1rem 1.5rem;
+}
+
+.nav-inner {
+  max-width: var(--container);
+  margin-inline: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 0.75rem 1.25rem;
+  /* Neumorphic card style + blur */
+  background: rgba(224, 229, 236, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: var(--neu-raised);
+  border-radius: var(--radius-md);
+}
+
+/* Brand */
+.nav-brand {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.5rem;
+  letter-spacing: -0.02em;
+  color: var(--clr-text);
+}
+
+/* Desktop links */
+.nav-links {
+  display: none;
+  list-style: none;
+  gap: 2rem;
+}
+
+.nav-links a {
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: var(--clr-text);
+  position: relative;
+  transition: color var(--transition);
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--clr-primary);
+  border-radius: 2px;
+  transition: width var(--transition);
+}
+
+.nav-links a:hover {
+  color: var(--clr-primary);
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+/* CV Button */
+.nav-cv-btn {
+  padding: 0.5rem 1.5rem;
+  font-size: 0.875rem;
+  display: none;
+}
+
+/* Hamburger button */
+.nav-hamburger {
+  width: 2.5rem;
+  height: 2.5rem;
+  flex-shrink: 0;
+}
+
+/* Mobile menu */
+.nav-mobile {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1.5rem 1.25rem;
+  margin-top: 0.75rem;
+  max-width: var(--container);
+  margin-inline: auto;
+  background: rgba(224, 229, 236, 0.95);
+  box-shadow: var(--neu-raised);
+  border-radius: var(--radius-md);
+}
+
+.nav-mobile a {
+  font-family: var(--font-body);
+  font-weight: 500;
+  padding: 0.5rem;
+  width: 100%;
+  text-align: center;
+  transition: color var(--transition);
+}
+
+.nav-mobile a:hover {
+  color: var(--clr-primary);
+}
+
+.nav-mobile .nav-cv-btn {
+  display: inline-flex;
+  margin-top: 0.5rem;
+}
+
+.nav-mobile.is-open {
+  display: flex;
+}
+
+/* --- Responsive --- */
+@media (min-width: 768px) {
+  .nav-links       { display: flex; }
+  .nav-cv-btn      { display: inline-flex; }
+  .nav-hamburger   { display: none; }
+}
